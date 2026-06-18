@@ -114,6 +114,39 @@ h1 {
   font-weight: 700;
 }
 
+.role strong,
+.role span {
+  display: block;
+}
+
+.role strong {
+  color: var(--gold);
+}
+
+.role span {
+  margin-top: 4px;
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.cv-export .hero h1 {
+  font-size: 32px;
+}
+
+.cv-export .role {
+  max-width: none;
+  white-space: nowrap;
+}
+
+.cv-export .role strong {
+  font-size: 15px;
+}
+
+.cv-export .role span {
+  font-size: 11.5px;
+}
+
 .availability {
   min-width: 112px;
   padding: 16px;
@@ -434,11 +467,28 @@ h4 {
   font-weight: 800;
 }
 
+.cv-export .ai-grid span {
+  border-color: rgba(8, 127, 140, 0.28);
+  background: var(--soft-teal);
+}
+
 .ai-focus-inline {
   grid-template-columns: 1fr;
   gap: 12px;
   margin-top: 26px;
   padding: 16px;
+}
+
+.stack-focus {
+  margin-top: 18px;
+}
+
+.tech-inline {
+  margin-top: 16px;
+}
+
+.tech-inline h2 {
+  margin-bottom: 10px;
 }
 
 .ai-focus-inline h2 {
@@ -456,6 +506,10 @@ h4 {
 .ai-focus-inline .ai-grid span {
   padding: 6px 8px;
   font-size: 11.5px;
+}
+
+.ai-compact .ai-grid {
+  gap: 5px;
 }
 
 .minor-missions {
@@ -579,16 +633,20 @@ h4 {
   }
 
   .cover {
-    padding-top: 12mm;
+    padding-top: 10mm;
   }
 
   .hero {
-    margin-bottom: 20px;
-    padding-bottom: 16px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+  }
+
+  .contact-strip {
+    margin-bottom: 12px;
   }
 
   .profile {
-    padding: 14px;
+    padding: 12px;
   }
 
   .profile p {
@@ -600,7 +658,7 @@ h4 {
   }
 
   .section {
-    margin-top: 12px;
+    margin-top: 10px;
   }
 
   .split {
@@ -660,14 +718,14 @@ h4 {
   }
 
   .ai-focus-inline {
-    margin-top: 18px;
-    padding: 12px;
+    margin-top: 10px;
+    padding: 10px;
   }
 
   .ai-focus-inline .ai-grid span,
   .skill-cloud span {
-    padding: 4px 6px;
-    font-size: 10.5px;
+    padding: 3px 5px;
+    font-size: 10px;
   }
 
   .skill-cloud {
@@ -882,5 +940,71 @@ h4 {
   .cv-layout,
   .cv-two-col {
     grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .cv-export .cover {
+    padding-top: 12mm;
+  }
+
+  .cv-export .cover .hero {
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+  }
+
+  .cv-export .cover .contact-strip {
+    margin-bottom: 18px;
+  }
+
+  .cv-export .cover .intro-grid {
+    margin-bottom: 28px;
+  }
+
+  .cv-export .cover .profile {
+    padding: 15px;
+  }
+
+  .cv-export .cover .profile p {
+    line-height: 1.55;
+  }
+
+  .cv-export .cover .section {
+    margin-top: 16px;
+  }
+
+  .cv-export .cover .split {
+    gap: 24px;
+  }
+
+  .cv-export .cover h2 {
+    margin-bottom: 10px;
+  }
+
+  .cv-export .cover .highlight-list li {
+    margin-bottom: 7px;
+  }
+
+  .cv-export .cover .info-block {
+    padding: 10px 0;
+  }
+
+  .cv-export .cover .ai-focus-inline {
+    margin-top: 16px;
+    padding: 13px;
+  }
+
+  .cv-export .cover .ai-focus-inline .ai-grid {
+    gap: 6px;
+  }
+
+  .cv-export .cover .ai-focus-inline .ai-grid span,
+  .cv-export .cover .skill-cloud span {
+    padding: 4px 6px;
+    font-size: 10px;
+  }
+
+  .cv-export .cover .skill-cloud {
+    gap: 6px;
   }
 }
