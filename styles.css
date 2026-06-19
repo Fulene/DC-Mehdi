@@ -1076,16 +1076,20 @@ h4 {
   }
 
   .dc-export .cover {
-    padding-top: 10mm;
+    padding-top: 9mm;
   }
 
   .dc-export .cover .hero {
-    margin-bottom: 20px;
-    padding-bottom: 15px;
+    margin-bottom: 14px;
+    padding-bottom: 13px;
+  }
+
+  .dc-export .cover .contact-strip {
+    margin-bottom: 8px;
   }
 
   .dc-export .cover .section {
-    margin-top: 18px;
+    margin-top: 15px;
   }
 
   .dc-export .cover .split {
