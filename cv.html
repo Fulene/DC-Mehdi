@@ -15,8 +15,8 @@
             <p class="kicker">Curriculum vitae</p>
             <h1>Mehdi Hamerlaine</h1>
             <p class="role">
-              <strong>Senior Fullstack Engineer / Tech Lead</strong>
-              <span>Java · Spring Boot · Angular · Architecture logicielle</span>
+              <strong>Ingénieur logiciel Fullstack Java / Angular<br>IA & Automatisation</strong>
+              <span>Java · Spring Boot · Angular · Next.js · Agents IA · Architecture logicielle</span>
             </p>
           </div>
           <aside class="availability">
@@ -36,16 +36,16 @@
           <div class="profile">
             <h2>Profil</h2>
             <p>
-              Développeur fullstack senior avec environ 10 ans d'expérience, spécialisé Java, Spring Boot et Angular.
+              Ingénieur logiciel fullstack senior, spécialisé Java, Spring Boot, Angular et intégration IA.
               J'interviens sur la conception, le développement et la modernisation d'applications critiques,
-              avec une attention forte portée à l'architecture logicielle, à la qualité du code, au delivery
-              et à la maintenabilité.
+              avec une attention forte portée à l'architecture logicielle, à la qualité du code, au delivery,
+              à l'automatisation et à la maintenabilité.
             </p>
             <p>
               J'évolue depuis plusieurs années sur des applications critiques au sein d'environnements exigeants :
-              aéronautique, défense, mutuelle sociale, fintech, IoT et SaaS. Capable d'intervenir comme développeur
-              senior, référent technique ou Tech Lead, aussi bien sur le cadrage technique que sur l'exécution
-              et l'accompagnement des équipes.
+              aéronautique, défense, mutuelle sociale, fintech, IoT et SaaS. J'intègre également les usages IA
+              dans mes projets : agents, RAG, automatisation de workflows, assistance au développement et enrichissement
+              de données métier. Capable d'intervenir comme développeur senior, référent technique ou Tech Lead.
             </p>
           </div>
         </section>
@@ -60,6 +60,7 @@
               <li>Rédaction de spécifications techniques</li>
               <li>Lead technique, revues de code et accompagnement d'équipe</li>
               <li>DevOps, CI/CD, conteneurisation et qualité de livraison</li>
+              <li>Agents IA, RAG, n8n et automatisation de workflows métier</li>
             </ul>
 
             <section class="ai-focus ai-focus-inline">
@@ -78,6 +79,7 @@
                 <span>Prompt engineering</span>
                 <span>RAG / bases de connaissance</span>
                 <span>Automatisation de tâches</span>
+                <span>n8n / CRM automatisé</span>
               </div>
             </section>
 
@@ -130,6 +132,9 @@
             <span>Kafka</span>
             <span>Docker</span>
             <span>Kubernetes</span>
+            <span>n8n</span>
+            <span>ChromaDB</span>
+            <span>OpenRouter</span>
             <span>GitLab CI</span>
             <span>Jenkins</span>
             <span>SonarQube</span>
@@ -169,13 +174,43 @@
                 <li>Développement et maintenance de fonctionnalités métier sur WebMRO, e-Ordering et Ordering.</li>
                 <li>Modernisation front Angular 18 : standalone components, Signals, NgRx Signal Store, RxJS et Angular Material.</li>
                 <li>Services backend Java 21 / Spring Boot, intégration SI Airbus, API REST et contrats OpenAPI.</li>
+                <li>Intégration d’une IA interne Data Science pour générer des requêtes métier complexes sur les flux spares / repairs, puis enrichir les résultats avec les données réelles de l’application.</li>
                 <li>Personnalisation SAP Commerce Cloud / Hybris sur des parcours e-commerce B2B complexes.</li>
                 <li>Analyse d'incidents, fiabilisation, refactoring, revues de code et optimisation de performance.</li>
               </ul>
             </div>
             <div>
               <h4>Stack</h4>
-              <p>Angular 18, TypeScript, Signals, NgRx Signal Store, Java 21, Spring Boot, Java 17, SAP Commerce Cloud, REST, OpenAPI, MariaDB, PostgreSQL, JUnit, Docker, GitLab CI, SAFE.</p>
+              <p>Angular 18, TypeScript, Signals, NgRx Signal Store, Java 21, Spring Boot, Java 17, SAP Commerce Cloud, IA interne Data Science, REST, OpenAPI, MariaDB, PostgreSQL, JUnit, Docker, GitLab CI, SAFE.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Projet IA</p>
+              <h3>Écosystème IA & automatisation</h3>
+            </div>
+            <p class="period">Projet personnel · Agents IA / RAG / workflows</p>
+          </div>
+          <p class="context">
+            Mise en place d’un écosystème d’agents IA autour d’Hermes Agent : bases de connaissance,
+            recherche sémantique, automatisation de prospection et préparation d’architectures chatbot RAG.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Configuration d’agents IA avec prompts système, mémoire persistante, skills métier et tâches planifiées.</li>
+                <li>Pipeline d’ingestion de formations : extraction YouTube, nettoyage, notes Markdown, chunking et vectorisation ChromaDB.</li>
+                <li>Automatisation de prospection : agrégation d’offres, filtrage, dédoublonnage, CRM Notion, templates email et suivi.</li>
+                <li>Conception d’une architecture chatbot RAG multi-client avec profils isolés et base de connaissance dédiée.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Hermes Agent, OpenRouter, ChromaDB, embeddings MiniLM / ONNX, Python, Deno JS, yt-dlp, Notion API, Google Ads API, Meta Graph API.</p>
             </div>
           </div>
         </article>
@@ -209,6 +244,42 @@
           </div>
         </article>
 
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Projet IA</p>
+              <h3>Automatisation leads agence web</h3>
+            </div>
+            <p class="period">Projet personnel · n8n / CRM IA</p>
+          </div>
+          <p class="context">
+            Automatisation du traitement commercial d’une agence web : CRM custom, qualification automatique,
+            synchronisation Calendly, relances et notifications.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Création d’un CRM custom assisté par IA pour suivre sources, statuts, historique et prochaines actions.</li>
+                <li>Workflows n8n connectant formulaires, emails, Calendly, notifications internes et mises à jour CRM.</li>
+                <li>Tri et scoring automatique des leads avec préqualification par agents IA.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>n8n, webhooks, Calendly, agents IA, scoring, qualification automatique, CRM custom, intégrations API.</p>
+            </div>
+          </div>
+        </article>
+
         <article class="experience">
           <div class="experience-head">
             <div>
@@ -220,7 +291,7 @@
           <p class="context">
             Conception et développement d'un produit SaaS d'administration de contenu, pensé pour centraliser
             la gestion de contenus, les espaces d'administration, les rôles utilisateurs et des workflows métier
-            dans une interface moderne et industrialisable.
+            dans une interface moderne et industrialisable. Produit développé en autonomie avec une démarche IA-first.
           </p>
           <div class="experience-body">
             <div>
@@ -228,6 +299,7 @@
               <ul>
                 <li>Conception produit, cadrage fonctionnel et choix de l'architecture applicative SaaS.</li>
                 <li>Développement fullstack Next.js / React : interfaces d'administration et composants réutilisables.</li>
+                <li>Utilisation intensive d’outils IA pour générer, challenger et refactorer le code, accélérer les itérations UI et fiabiliser les choix techniques.</li>
                 <li>Mise en place de l'authentification, de la gestion des rôles, des accès et des API routes.</li>
                 <li>Structuration des modèles de données, pages d'administration et parcours de gestion de contenu.</li>
                 <li>Travail sur la qualité de code, la maintenabilité et la capacité à faire évoluer le produit.</li>
@@ -235,18 +307,10 @@
             </div>
             <div>
               <h4>Stack</h4>
-              <p>Next.js, React, TypeScript, SCSS, API routes, authentification, gestion des rôles, architecture SaaS, UI d'administration, ouverture NestJS.</p>
+              <p>Next.js, React, TypeScript, SCSS, API routes, authentification, gestion des rôles, architecture SaaS, UI d'administration, assistants IA, prompt engineering.</p>
             </div>
           </div>
         </article>
-
-      </section>
-
-      <section class="page">
-        <header class="page-heading">
-          <p>Expériences professionnelles</p>
-          <h2>Suite chronologique</h2>
-        </header>
 
         <article class="experience">
           <div class="experience-head">
@@ -277,6 +341,14 @@
             </div>
           </div>
         </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
 
         <article class="experience">
           <div class="experience-head">
@@ -337,13 +409,6 @@
             </div>
           </div>
         </article>
-      </section>
-
-      <section class="page">
-        <header class="page-heading">
-          <p>Expériences professionnelles</p>
-          <h2>Suite chronologique</h2>
-        </header>
 
         <article class="experience">
           <div class="experience-head">
@@ -373,6 +438,14 @@
             </div>
           </div>
         </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
 
         <article class="experience compact">
           <div class="experience-head">
@@ -435,14 +508,6 @@
           </div>
         </article>
 
-      </section>
-
-      <section class="page">
-        <header class="page-heading">
-          <p>Expériences professionnelles</p>
-          <h2>Suite chronologique</h2>
-        </header>
-
         <article class="experience compact">
           <div class="experience-head">
             <div>
@@ -472,6 +537,14 @@
             </div>
           </div>
         </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
 
         <section class="minor-missions">
           <h2>Autres missions réalisées</h2>
