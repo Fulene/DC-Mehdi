@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dossier de compétences - Mehdi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="document dc-export">
+      <section class="page cover">
+        <header class="hero">
+          <img class="profile-photo" src="assets/img_profile.png" alt="Portrait de Mehdi Hamerlaine" />
+          <div>
+            <p class="kicker">Dossier de compétences</p>
+            <h1>Mehdi Hamerlaine</h1>
+            <p class="role">
+              <strong>Ingénieur logiciel Fullstack Java / Angular<br>IA & Automatisation</strong>
+              <span>Java · Spring Boot · Angular · Next.js · Agents IA · Architecture logicielle</span>
+            </p>
+          </div>
+          <aside class="availability">
+            <span>Disponible</span>
+            <strong>ASAP</strong>
+            <small>9+ ans d'expérience</small>
+          </aside>
+        </header>
+
+        <section class="contact-strip">
+          <span>32330, Gers</span>
+          <span>+33 7 56 93 07 97</span>
+          <span>mehdi.fulene@gmail.com</span>
+        </section>
+
+        <section class="section split">
+          <div>
+            <h2>Domaines de compétences</h2>
+            <ul class="highlight-list">
+              <li>Conception, architecture et ingénierie logicielle</li>
+              <li>Développement fullstack Java / Spring / Angular / Next.js</li>
+              <li>Intégration IA, agents, RAG et automatisation de workflows métier</li>
+              <li>Analyse du besoin et cadrage technique</li>
+              <li>Rédaction de spécifications techniques</li>
+              <li>Lead technique, revues de code et accompagnement d'équipe</li>
+              <li>DevOps, CI/CD, conteneurisation et qualité de livraison</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2>Formation & langues</h2>
+            <div class="info-block">
+              <strong>2018</strong>
+              <span>Concepteur Développeur Informatique</span>
+            </div>
+            <div class="info-block">
+              <strong>Autodidacte</strong>
+              <span>OpenClassrooms, Udemy, forums, YouTube, cursus ingénieur ENSET Hassan II</span>
+            </div>
+            <div class="info-block">
+              <strong>Langues</strong>
+              <span>Français, anglais, arabe</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section ai-tech-row">
+          <section class="ai-focus ai-focus-inline">
+            <div>
+              <h2>IA & agents</h2>
+              <p>
+                Expérimentation et intégration de solutions IA dans des applications métier et outils développeur.
+              </p>
+            </div>
+            <div class="ai-grid">
+              <span>Consommation d'API IA</span>
+              <span>Connexion de services IA</span>
+              <span>Développement d'agents IA</span>
+              <span>Workflows agentiques</span>
+              <span>Gouvernance des agents</span>
+              <span>Prompt engineering</span>
+              <span>RAG / bases de connaissance</span>
+              <span>Automatisation de tâches</span>
+              <span>n8n / CRM automatisé</span>
+            </div>
+          </section>
+
+          <div class="tech-panel">
+            <h2>Environnement technique</h2>
+            <div class="skill-cloud">
+              <span>Java 8-21</span>
+              <span>Spring Boot</span>
+              <span>Spring Batch</span>
+              <span>Hibernate / JPA</span>
+              <span>Angular 4-19</span>
+              <span>Next.js</span>
+              <span>NestJS</span>
+              <span>Signals</span>
+              <span>NgRx Signal Store</span>
+              <span>TypeScript</span>
+              <span>RxJS</span>
+              <span>SCSS</span>
+              <span>REST</span>
+              <span>OpenAPI</span>
+              <span>SOAP</span>
+              <span>Kafka</span>
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>n8n</span>
+              <span>ChromaDB</span>
+              <span>OpenRouter</span>
+              <span>GitLab CI</span>
+              <span>Jenkins</span>
+              <span>SonarQube</span>
+              <span>PostgreSQL</span>
+              <span>MariaDB</span>
+              <span>MySQL</span>
+              <span>Keycloak</span>
+              <span>Agile Scrum / SAFE</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Expériences professionnelles</h2>
+          <ol class="timeline">
+            <li>
+              <time>2026</time>
+              <span>Airbus Helicopters - Senior Fullstack Java / Angular</span>
+            </li>
+            <li>
+              <time>Projet IA</time>
+              <span>Écosystème IA & automatisation - agents, RAG et workflows métier</span>
+            </li>
+            <li>
+              <time>Projet SaaS</time>
+              <span>Content Admin SaaS - Fondateur / développeur fullstack Next.js</span>
+            </li>
+            <li>
+              <time>2025</time>
+              <span>Web-Atrio - Expert Front Angular</span>
+            </li>
+            <li>
+              <time>Projet IA</time>
+              <span>Automatisation leads agence web - CRM IA, n8n et agents</span>
+            </li>
+            <li>
+              <time>2022 - 2025</time>
+              <span>iMSA - Tech Lead Fullstack</span>
+            </li>
+            <li>
+              <time>2023</time>
+              <span>Anysense - CTO</span>
+            </li>
+            <li>
+              <time>2022 - 2023</time>
+              <span>StackinSat - Ingénieur logiciel fullstack</span>
+            </li>
+            <li>
+              <time>2020 - 2022</time>
+              <span>Synox - Ingénieur logiciel fullstack</span>
+            </li>
+            <li>
+              <time>2020</time>
+              <span>U-Need - Concepteur développeur</span>
+            </li>
+            <li>
+              <time>2019 - 2020</time>
+              <span>Capgemini pour Safran - Ingénieur logiciel / Tech Lead</span>
+            </li>
+            <li>
+              <time>2018 - 2019</time>
+              <span>Block IT - Développeur fullstack JS</span>
+            </li>
+            <li>
+              <time>2016 - 2018</time>
+              <span>Autres projets - Missions indépendantes et projets scolaires</span>
+            </li>
+          </ol>
+        </section>
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Détail chronologique</h2>
+        </header>
+
+        <article class="experience featured">
+          <div class="experience-head">
+            <div>
+              <p class="company">Airbus Helicopters</p>
+              <h3>Senior Fullstack Java / Angular</h3>
+            </div>
+            <p class="period">Jan. 2026 - Juil. 2026 · 7 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Aéronautique - Développement et maintenance de plateformes digitales dédiées au support logistique
+            des hélicoptères Airbus, permettant la consultation des catalogues, l'achat de pièces détachées,
+            la gestion des commandes, des offres commerciales et des demandes de maintenance.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Intervention sur plusieurs applications stratégiques Airbus Helicopters destinées aux opérateurs,
+              centres de maintenance et clients du groupe. Ces plateformes couvrent notamment :
+            </p>
+            <ul>
+              <li>La recherche et la consultation de pièces détachées aéronautiques.</li>
+              <li>L'achat et le suivi des commandes de pièces.</li>
+              <li>La gestion des offres commerciales et des certificats associés.</li>
+              <li>Le traitement des demandes de maintenance et de réparation.</li>
+              <li>Le suivi des actions utilisateurs et des workflows métier.</li>
+              <li>L'accès aux catalogues produits Airbus.</li>
+            </ul>
+            <p>
+              Participation aux évolutions fonctionnelles et techniques de WebMRO, e-Ordering
+              (SAP Commerce Cloud / Hybris) et Ordering dans un contexte international.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Développement et maintenance de fonctionnalités métier complexes sur WebMRO, e-Ordering et Ordering.</li>
+                <li>Développement frontend Angular 18 avec standalone components, Signals et NgRx Signal Store.</li>
+                <li>Développement et maintenance de services backend Java 21 / Spring Boot et intégration avec les différents systèmes Airbus.</li>
+                <li>Intégration d’une IA interne développée par l’équipe Data Science pour assister la génération de requêtes métier complexes, notamment pour l’achat massif de pièces détachées (spares) et les demandes de réparation (repairs), avec enrichissement des résultats par les données applicatives réelles.</li>
+                <li>Développement et personnalisation de fonctionnalités SAP Commerce Cloud / Hybris pour les parcours e-commerce B2B.</li>
+                <li>Analyse et résolution d'incidents fonctionnels et techniques sur des processus critiques de commande et de gestion des offres.</li>
+                <li>Écriture et maintenance de tests unitaires et d'intégration garantissant la qualité des livraisons.</li>
+                <li>Revues de code, refactorings et optimisations de performance selon les principes Clean Code et Clean Architecture.</li>
+                <li>Collaboration avec les Product Owners, équipes métier, UX, QA et équipes de développement en Agile Scrum.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Frontend : Angular 18, TypeScript, Signals, NgRx Signal Store, RxJS, SCSS, Angular Material.</p>
+              <p>Backend : Java 21, Spring Boot, Java 17, SAP Commerce Cloud / Hybris.</p>
+              <p>API et données : REST, OpenAPI, MariaDB, PostgreSQL. Tests : JUnit.</p>
+              <p>CI/CD et Ops : Git, Docker, GitLab CI. Méthodologie : Agile SAFE.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Projet IA</p>
+              <h3>Écosystème IA & automatisation - agents, RAG et workflows métier</h3>
+            </div>
+            <p class="period">Projet personnel · IA & automatisation</p>
+          </div>
+          <p class="context">
+            Mise en place d’un écosystème IA avancé autour d’Hermes Agent, combinant agents LLM,
+            bases de connaissance, automatisations métier et architecture RAG multi-client.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              L’objectif était de disposer d’un environnement IA opérationnel pour accélérer la veille,
+              l’apprentissage, la prospection et la production d’outils métier : ingestion de formations,
+              recherche sémantique, synthèses automatisées, exploitation d’APIs Ads et préparation
+              d’architectures chatbot RAG isolées par client.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Configuration d’agents IA : profils, prompts système, mémoire persistante, skills métier et planification de tâches.</li>
+                <li>Création d’un pipeline d’ingestion de formations : extraction YouTube, parsing VTT, nettoyage, notes Markdown, chunking et vectorisation ChromaDB.</li>
+                <li>Industrialisation d’une base de connaissance interrogeable par agent IA, avec synthèses et recherche sémantique sur des corpus Google Ads / Meta Ads / GA4.</li>
+                <li>Automatisation de prospection freelance : agrégation d’offres, filtrage, dédoublonnage, CRM Notion, templates email et suivi des réponses.</li>
+                <li>Conception d’une architecture chatbot RAG multi-client : widget JS, gateway, profils isolés, ChromaDB par client et streaming SSE.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Hermes Agent, OpenRouter, DeepSeek, prompts système, mémoire, skills, cron jobs.</p>
+              <p>ChromaDB, embeddings MiniLM / ONNX, Markdown, Python, Deno JS, yt-dlp, Notion API, Google Ads API, Meta Graph API.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Projet SaaS</p>
+              <h3>Content Admin SaaS - Fondateur / développeur fullstack</h3>
+            </div>
+            <p class="period">Projet personnel · Produit SaaS</p>
+          </div>
+          <p class="context">
+            Conception et développement d'un SaaS d'administration de contenu, pensé pour centraliser
+            la gestion de contenus, d'espaces d'administration et de workflows métier dans une interface
+            moderne et industrialisable. Le produit a été développé en autonomie avec une démarche IA-first.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Conception produit, cadrage fonctionnel et choix de l'architecture applicative.</li>
+                <li>Développement fullstack avec Next.js : interfaces d'administration, composants réutilisables et expérience responsive.</li>
+                <li>Utilisation intensive d’outils IA pour générer, challenger et refactorer le code, accélérer les itérations UI et fiabiliser les choix techniques.</li>
+                <li>Mise en place des briques d'authentification, de gestion des rôles et de sécurisation des accès.</li>
+                <li>Structuration des modèles de données, pages d'administration et parcours de gestion de contenu.</li>
+                <li>Travail sur la qualité de code, la maintenabilité et la capacité à faire évoluer le produit.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Next.js, React, TypeScript, SCSS, API routes, authentification, gestion des rôles, architecture SaaS, UI d'administration, assistants IA, prompt engineering.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Web-Atrio</p>
+              <h3>Expert Front Angular</h3>
+            </div>
+            <p class="period">Juil. 2025 - Sept. 2025 · 3 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Immobilier - Plateforme de gestion immobilière couvrant les biens, les locations,
+            la vérification de documents, la solvabilité des demandeurs et l'administration.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Intégré dès la phase de MVP, j'ai contribué à la conception et au développement d'une plateforme
+              SaaS destinée à la gestion complète d'un parc immobilier. L'objectif était de permettre aux
+              administrateurs, propriétaires et gestionnaires de centraliser les informations sur les biens,
+              d'automatiser les processus de location et de simplifier les vérifications de solvabilité et
+              de conformité documentaire.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Conception d'une architecture front moderne Angular 19 avec Signals et Signal Store.</li>
+                <li>Développement du MVP puis de la version 1 avec une forte exigence de qualité et de performance.</li>
+                <li>Écriture et maintenance de tests unitaires exhaustifs avec Karma / Jasmine.</li>
+                <li>Optimisation des performances et refactorings continus selon les principes Clean Architecture et Craftsmanship.</li>
+                <li>Collaboration étroite avec une équipe backend de 4 développeurs pour intégrer des API REST sécurisées.</li>
+                <li>Participation aux rituels Scrum et à la planification des sprints.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Frontend : Angular 19, standalone components, Signals, Signal Store, TypeScript, RxJS, SCSS.</p>
+              <p>Tests : Karma, Jasmine. CI/CD et Ops : Git, Docker, Azure DevOps.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Projet IA</p>
+              <h3>Automatisation leads agence web - CRM IA, n8n et agents</h3>
+            </div>
+            <p class="period">Projet personnel · Automatisation métier</p>
+          </div>
+          <p class="context">
+            Automatisation des processus de gestion de leads d’une agence web : qualification, suivi,
+            relances, synchronisation avec les outils de rendez-vous et centralisation CRM.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Conception d’un CRM custom assisté par IA pour centraliser prospects, statuts, sources, historique et prochaines actions.</li>
+                <li>Création de workflows n8n connectant formulaires, emails, Calendly, notifications internes et mises à jour CRM.</li>
+                <li>Tri automatique des leads selon source, niveau d’intention, budget, urgence et typologie de besoin.</li>
+                <li>Utilisation d’agents IA pour préqualifier les demandes, préparer les résumés commerciaux et suggérer les prochaines actions.</li>
+                <li>Automatisation des relances et notifications pour réduire les oublis et accélérer le traitement des opportunités.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>n8n, webhooks, Calendly, email, formulaires, agents IA, scoring, qualification automatique, CRM custom, intégrations API.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">iMSA</p>
+              <h3>Tech Lead Fullstack</h3>
+            </div>
+            <p class="period">Dec. 2022 - Juin 2025 · 2 ans 6 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Mutuelle sociale - Envoi de documents personnalisés à des millions d'adhérents.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Développement, maintenance et évolution d'un logiciel métier stratégique utilisé par les agents
+              de caisse des mutuelles pour configurer les campagnes d'envoi de documents aux adhérents :
+              courriers, relances vaccinales, prévention et autres communications personnalisées.
+            </p>
+            <p>Le système permet de :</p>
+            <ul>
+              <li>Définir les types de documents à envoyer selon des règles complexes et des critères de priorisation.</li>
+              <li>Gérer les canaux d'envoi, les pièces jointes, les déroutages et les cas particuliers.</li>
+              <li>Orchestrer des flux asynchrones à très fort volume, concernant des millions de destinataires.</li>
+            </ul>
+            <p>
+              L'écosystème repose sur trois applications Java interconnectées via SOAP / REST, une application
+              Angular, des batchs quotidiens de récupération des données adhérents et HornetMQ pour acheminer
+              les documents vers les plateformes d'envoi.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Lead technique de 4 à 5 développeurs au sein d'une squad agile d'environ 10 personnes avec PO et Scrum Master.</li>
+                <li>Architecture et conception logicielle des applications Java et Angular en lien avec l'architecte iMSA.</li>
+                <li>Pilotage de la dette technique : audits, plans de refactoring et mise à jour des stacks.</li>
+                <li>Migration progressive d'Angular 13 vers Angular 19 avec standalone components, lazy loading et Signals.</li>
+                <li>Participation aux rituels agiles, aux focus groupes métier et à la conception des interfaces sous Figma.</li>
+                <li>Conduite d'un projet parallèle de nouvelle architecture microservices avec Kafka, Docker et Kubernetes.</li>
+                <li>Responsabilité des pipelines Jenkins : build, tests unitaires, SonarQube, Artifactory, déploiement et release.</li>
+                <li>Revues de code systématiques et gestion collaborative des projets sous GitLab.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Backend : Java 8, Spring Boot, Spring Batch, Hibernate, HornetMQ, Kafka, SOAP / REST.</p>
+              <p>Frontend : Angular 13 à 19, standalone components, lazy loading, Signals.</p>
+              <p>Data : PostgreSQL. Sécurité : Keycloak, SSO et gestion des rôles.</p>
+              <p>Ops : Jenkins, GitLab CI, Docker, Kubernetes, Artifactory, SonarQube.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Anysense</p>
+              <h3>CTO</h3>
+            </div>
+            <p class="period">Aout 2023 - Nov. 2023 · 4 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Énergies renouvelables - Lancement d'une marketplace collaborative entre acteurs du secteur.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Contacté par le CEO d'une startup en phase de lancement, j'ai été chargé de concevoir,
+              développer et sécuriser le MVP d'une plateforme de mise en relation pour les installateurs,
+              experts et porteurs de projets du secteur des énergies renouvelables.
+            </p>
+            <p>
+              L'ambition était de créer une marketplace sectorielle combinant moteur de recherche,
+              profils notés dynamiquement selon plusieurs critères et outils collaboratifs.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Définition de la stratégie technique et choix d'une architecture orientée microservices.</li>
+                <li>Architecture conteneurisée : chaque service, application et base de données dans un conteneur Docker dédié.</li>
+                <li>Orchestration via Traefik pour le reverse proxy, le routage et la gestion automatique des certificats SSL.</li>
+                <li>Déploiement de l'infrastructure sur VPS Ubuntu : Hostinger, DNS, SSL, SMTP et sauvegardes PostgreSQL.</li>
+                <li>Développement backend Java 20 / Spring Boot / Hibernate avec DDD et TDD.</li>
+                <li>Développement frontend Angular 16 standalone et mise en place du SSR Angular Universal pour le SEO.</li>
+                <li>Intégration de Keycloak pour l'authentification centralisée, les rôles et les JWT.</li>
+                <li>Conception de deux applications Angular : interface publique SSR et backoffice interne sécurisé.</li>
+                <li>CI/CD GitLab avec déploiement automatique en staging et production en moins de cinq minutes.</li>
+                <li>Intégration de GA4, Search Console et Hotjar.</li>
+                <li>Participation aux réflexions business : offre, marketing, monétisation et finance.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Backend : Java 20, Spring Boot, Hibernate, Spring Security, Keycloak, DDD, TDD.</p>
+              <p>Frontend : Angular 16 standalone, Angular Universal, SCSS.</p>
+              <p>Ops : Docker, Traefik, GitLab CI/CD, VPS Ubuntu, Hostinger, PostgreSQL et sauvegardes.</p>
+              <p>Outils métier : Stripe, Brevo, GA4, Search Console, Hotjar.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">StackinSat</p>
+              <h3>Ingénieur logiciel fullstack</h3>
+            </div>
+            <p class="period">Jan. 2022 - Fev. 2023 · 1 an 1 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Blockchain / Bitcoin - Plateforme d'échange et d'épargne mensuelle en Bitcoin en mode DCA.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              StackinSat développe une application web d'épargne Bitcoin accessible aux particuliers comme
+              aux professionnels, permettant d'investir régulièrement à partir de 10 euros par mois.
+              L'objectif est de démocratiser l'accès au Bitcoin avec un haut niveau de sécurité,
+              de traçabilité et de scalabilité.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Participation active aux décisions d'architecture en collaboration directe avec le CTO.</li>
+                <li>Développement du cœur fonctionnel : simulateurs d'investissement, souscription, wallets et dashboards.</li>
+                <li>Gestion complète des paiements par carte bancaire et intégration des prestataires via webhooks et callbacks.</li>
+                <li>Sécurisation des transactions et mise en place des notifications utilisateur par email et dans l'interface.</li>
+                <li>Création d'animations frontend pour améliorer l'expérience utilisateur.</li>
+                <li>Architecture asynchrone Kafka Streams et Batch pour fluidifier les traitements métier et découpler les services.</li>
+                <li>Développement backend Java / Spring avec API REST et sécurisation JWT.</li>
+                <li>Développement Angular responsive portant une partie importante de la logique métier.</li>
+                <li>PostgreSQL avec versioning du schéma via Liquibase.</li>
+                <li>Création et amélioration de deux interfaces Angular : espace public et backoffice interne.</li>
+                <li>Encadrement des nouveaux arrivants et soutien quotidien aux profils juniors.</li>
+                <li>Déploiement et maintenance sur Linux / OVH VPS, avec CI/CD GitLab.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Backend : Java 13, Spring Boot, Hibernate, JWT, Kafka Streams et Batch.</p>
+              <p>Frontend : Angular 14, espace public, backoffice et animations CSS / TypeScript.</p>
+              <p>Data : PostgreSQL, Liquibase. Ops : Docker, GitLab CI/CD, VPS OVH, Linux.</p>
+              <p>Sécurité : SSL, JWT et sécurisation des flux de paiement.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience">
+          <div class="experience-head">
+            <div>
+              <p class="company">Synox</p>
+              <h3>Ingénieur logiciel fullstack</h3>
+            </div>
+            <p class="period">Nov. 2020 - Jan. 2022 · 1 an 2 mois · Full remote</p>
+          </div>
+          <p class="context">
+            Internet des objets - Conception d'une suite logicielle modulaire pour piloter et sécuriser
+            des objets connectés.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Synox est spécialisée dans l'intégration et l'édition de solutions IoT pour l'industrie,
+              le transport et l'énergie. J'ai participé à la création et à l'évolution de logiciels métier permettant de :
+            </p>
+            <ul>
+              <li>Superviser un parc d'objets connectés multi-connectivité.</li>
+              <li>Traiter, visualiser et personnaliser les données collectées dans une interface centralisée.</li>
+              <li>Sécuriser les flux de données de bout en bout.</li>
+              <li>Gérer et piloter une flotte de véhicules connectés.</li>
+            </ul>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Développement fullstack d'un système de contrôle à distance des objets.</li>
+                <li>Programmation d'objets via des calendriers dynamiques.</li>
+                <li>Fonctionnalités de sécurisation à distance des flux et des objets.</li>
+                <li>Conception technique et architecture logicielle sur plusieurs modules stratégiques.</li>
+                <li>Maintenance corrective et évolutive d'une suite existante de logiciels IoT.</li>
+                <li>Refonte technique progressive de composants AngularJS vers Angular 12.</li>
+                <li>Travail en binôme avec des développeurs expérimentés dans un environnement très formateur.</li>
+                <li>Mise en qualité des livrables et application des bonnes pratiques de clean code et de tests.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Backend : Java 8, Spring Boot, Hibernate, OAuth2.</p>
+              <p>Frontend : AngularJS, Angular 12. Data : PostgreSQL, InfluxDB.</p>
+              <p>Ops : Docker, GitLab CI/CD. Domaine : IoT, sécurité, réseau et véhicules connectés.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences professionnelles</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">U-Need</p>
+              <h3>Concepteur développeur</h3>
+            </div>
+            <p class="period">Juin 2020 - Oct. 2020 · 4 mois · Full remote</p>
+          </div>
+          <p class="context">
+            R&D - Exploration de nouvelles pistes produits et technologiques dans une startup early-stage.
+          </p>
+          <div class="functional-context">
+            <h4>Contexte fonctionnel</h4>
+            <p>
+              Intégré dans une phase d'expérimentation technologique et de structuration, l'objectif était
+              de poser les bases techniques d'un futur produit mobile et de renforcer les briques backend
+              existantes. Cette mission m'a permis de monter en compétences sur les technologies mobiles
+              et de contribuer aux réflexions stratégiques autour de l'architecture logicielle.
+            </p>
+          </div>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Conception et refonte d'architectures backend Java selon les principes de la POO : modularité, réutilisabilité, testabilité.</li>
+                <li>Auto-formation avancée sur React Native : approche mobile-first, navigation et intégration d'API REST.</li>
+                <li>Participation à une veille technologique structurée : benchmark de frameworks mobiles et outils dev cross-platform.</li>
+                <li>Contribution à l'amélioration continue des pratiques internes : revues de code, documentation, structuration des projets.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Backend : Java, programmation orientée objet et design patterns.</p>
+              <p>Mobile : React Native, POC et autoformation. Outils : Git, Visual Studio Code, Postman.</p>
+              <p>Approche : exploration technologique, prototypage rapide et veille active.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Capgemini pour Safran</p>
+              <h3>Ingénieur logiciel / Tech Lead</h3>
+            </div>
+            <p class="period">Mars 2019 - Juin 2020 · Toulouse</p>
+          </div>
+          <p class="context">
+            Secteur de la défense - Gestion du cycle de vie des moteurs d'avions militaires Safran.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Refonte de logiciels middlewares existants et maintenance applicative en TMA.</li>
+                <li>Création d'un logiciel middleware complexe pour le SI Safran.</li>
+                <li>Conception, architecture et utilisation de l'API SOA Teamcenter.</li>
+                <li>Migration et modernisation de diverses applications.</li>
+                <li>Prise en charge de l'intégration et du déploiement des applications.</li>
+                <li>Interactions avec le client et rédaction de documentations techniques.</li>
+                <li>Gestion et intégration de 3 développeurs, dont un en Inde, et de 2 stagiaires.</li>
+                <li>Gestion de la dette technique.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Java 8, Spring, Hibernate, Oracle SQL Developer, Jenkins, GitHub, MobaXterm, IntelliJ, Windows, Linux, Agile SAFE.</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences et projets</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Block IT</p>
+              <h3>Développeur fullstack JS</h3>
+            </div>
+            <p class="period">Nov. 2018 - Fev. 2019 · Toulouse</p>
+          </div>
+          <p class="context">
+            Startup - Développement d'une application permettant aux entreprises de devenir conformes
+            au RGPD de manière simple, rapide et efficace.
+          </p>
+          <div class="experience-body">
+            <div>
+              <h4>Contribution</h4>
+              <ul>
+                <li>Création d'IHM Angular : modules, components, directives, binding et styles SASS.</li>
+                <li>Conception backend : modèle en couche, services et DAO.</li>
+                <li>Programmation réactive RxJS : observables et subjects.</li>
+                <li>Routing, guards, resolvers et data providing.</li>
+                <li>Triggers et fonctions SQL.</li>
+                <li>Tests unitaires, tests E2E Cypress et mise en place de Hotjar.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <p>Angular 4, Node.js, GraphQL, PostGraphile, PostgreSQL, RxJS, SASS, Cypress, Windows, Linux, Agile Kanban.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 3 mois</p>
+              <h3>Site officiel Royal Food</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Conception et développement complet d'un site officiel avec une attention particulière portée
+            à l'identité visuelle, au responsive et à l'optimisation du rendu web.
+          </p>
+          <ul>
+            <li>Maquettage de l'application et élaboration du design.</li>
+            <li>Création de la structure HTML, intégration du template et responsive design.</li>
+            <li>Création des animations adaptées à la responsive.</li>
+            <li>Développement backend : base de données, services et traitements.</li>
+            <li>Optimisation du site : factorisation du code, minimisation des fichiers et compression des images.</li>
+          </ul>
+          <p class="stack-line">HTML5, CSS3, JavaScript, PHP, Symfony, MySQL, jQuery, GSAP, ScrollMagic, PHPStorm, VS Code.</p>
+        </article>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 3 semaines</p>
+              <h3>Portfolio - CV personnel</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Réalisation d'un portfolio personnel avec travail sur le contenu, l'identité visuelle,
+            les animations et la mise en relation.
+          </p>
+          <ul>
+            <li>Définition du contenu : textes, informations et images.</li>
+            <li>Élaboration du design, création de la structure HTML et intégration responsive.</li>
+            <li>Création des animations adaptées à la responsive.</li>
+            <li>Création du module de mise en relation.</li>
+            <li>Optimisation du site : factorisation du code, compression des images et recensement web.</li>
+          </ul>
+          <p class="stack-line">PHP, Symfony, JavaScript, jQuery, HTML5, CSS3, SASS, GSAP, ScrollMagic, Visual Studio Code, PHPStorm.</p>
+        </article>
+
+      </section>
+
+      <section class="page dc-projects-page">
+        <header class="page-heading">
+          <p>Expériences et projets</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Scolaire · 2 jours</p>
+              <h3>Application Spring Batch</h3>
+            </div>
+            <p class="period">Concepteur développeur backend</p>
+          </div>
+          <p class="context">
+            Projet backend centré sur l'architecture SI et l'intégration de traitements batch avec Spring Batch.
+          </p>
+          <ul>
+            <li>Architecture et conception SI.</li>
+            <li>Implémentation métier.</li>
+            <li>Intégration système batch processing avec Spring Batch : Job, Step, Processor.</li>
+          </ul>
+          <p class="stack-line">Java 8, Spring MVC, Spring Data, Spring Batch, Hibernate, IntelliJ.</p>
+        </article>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 2 jours</p>
+              <h3>Site officiel société de maçonnerie</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Création d'un site officiel pour une société de maçonnerie, avec prise en charge du contenu,
+            du design, de l'intégration responsive et de l'optimisation web.
+          </p>
+          <ul>
+            <li>Définition du contenu : textes, informations et images.</li>
+            <li>Élaboration du design et création de la structure HTML.</li>
+            <li>Intégration du template, responsive design et animations adaptées à la responsive.</li>
+            <li>Optimisation du site : factorisation du code et compression des images.</li>
+          </ul>
+          <p class="stack-line">JavaScript, jQuery, HTML5, CSS3, VS Code.</p>
+        </article>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 2 jours</p>
+              <h3>Site officiel société de plomberie</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Création d'un site officiel pour une société de plomberie, avec le même niveau d'attention
+            sur le contenu, le design, l'intégration responsive et l'optimisation front.
+          </p>
+          <ul>
+            <li>Définition du contenu : textes, informations et images.</li>
+            <li>Élaboration du design et création de la structure HTML.</li>
+            <li>Intégration du template, responsive design et animations adaptées à la responsive.</li>
+            <li>Optimisation du site : factorisation du code et compression des images.</li>
+          </ul>
+          <p class="stack-line">JavaScript, jQuery, HTML5, CSS3, VS Code, PHPStorm.</p>
+        </article>
+
+      </section>
+
+      <section class="page">
+        <header class="page-heading">
+          <p>Expériences et projets</p>
+          <h2>Suite chronologique</h2>
+        </header>
+
+        <article class="experience compact">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 3 jours</p>
+              <h3>Chat Java</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Conception et développement d'une application de chat avec client léger JavaScript,
+            backend Java et documentation du web service.
+          </p>
+          <ul>
+            <li>Maquettage et intégration de l'IHM.</li>
+            <li>Conception : MCD, MLD, diagrammes de séquence et de classe.</li>
+            <li>Rédaction de la documentation du web service.</li>
+            <li>Implémentation Java SE, tests, gestion des erreurs et implémentation JavaScript du client léger.</li>
+          </ul>
+          <p class="stack-line">Java, JavaScript, jQuery, HTML5, CSS3, SASS, MySQL, Visual Code Studio, Eclipse, WindowsBuilder.</p>
+        </article>
+
+        <article class="experience compact final-project">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 2 semaines</p>
+              <h3>Application Android Vélib' toulousain</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Développement d'une application Android autour de l'usage des Vélib' toulousains, avec
+            logique mobile et structuration applicative native.
+          </p>
+          <p class="stack-line">Java 8, Android Studio.</p>
+        </article>
+
+        <article class="experience compact final-project">
+          <div class="experience-head">
+            <div>
+              <p class="company">Indépendant · 4 jours</p>
+              <h3>Application Boulodromes Toulousain</h3>
+            </div>
+            <p class="period">Concepteur développeur fullstack</p>
+          </div>
+          <p class="context">
+            Création d'une application web dédiée aux boulodromes toulousains, avec intégration responsive
+            et interface légère.
+          </p>
+          <p class="stack-line">JavaScript, jQuery, HTML5, CSS3, SASS, Visual Studio Code.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

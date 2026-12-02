@@ -1002,6 +1002,15 @@ h4 {
 }
 
 @media print {
+  .cv-export .experience {
+    padding: 11px;
+    line-height: 1.4;
+  }
+
+  .cv-export .experience li {
+    margin-bottom: 4px;
+  }
+
   .cv-export .cover {
     padding-top: 12mm;
   }
@@ -1186,65 +1195,37 @@ h4 {
     min-height: 0;
   }
 
-  .dc-export > .page:nth-of-type(2) .experience,
-  .dc-export > .page:nth-of-type(4) .experience,
-  .dc-export > .page:nth-of-type(5) .experience,
-  .dc-export > .page:nth-of-type(6) .experience,
-  .dc-export > .page:nth-of-type(7) .experience {
+  .dc-export > .page.dc-detail-page .experience {
     padding: 16px;
   }
 
-  .dc-export > .page:nth-of-type(2) h3,
-  .dc-export > .page:nth-of-type(4) h3,
-  .dc-export > .page:nth-of-type(5) h3,
-  .dc-export > .page:nth-of-type(6) h3,
-  .dc-export > .page:nth-of-type(7) h3 {
+  .dc-export > .page.dc-detail-page h3 {
     font-size: 20px;
   }
 
-  .dc-export > .page:nth-of-type(2) .context,
-  .dc-export > .page:nth-of-type(4) .context,
-  .dc-export > .page:nth-of-type(5) .context,
-  .dc-export > .page:nth-of-type(6) .context,
-  .dc-export > .page:nth-of-type(7) .context {
+  .dc-export > .page.dc-detail-page .context {
     margin: 10px 0 13px;
     font-size: 13px;
     line-height: 1.55;
   }
 
-  .dc-export > .page:nth-of-type(2) .functional-context,
-  .dc-export > .page:nth-of-type(4) .functional-context,
-  .dc-export > .page:nth-of-type(5) .functional-context,
-  .dc-export > .page:nth-of-type(6) .functional-context,
-  .dc-export > .page:nth-of-type(7) .functional-context {
+  .dc-export > .page.dc-detail-page .functional-context {
     margin-bottom: 14px;
     padding: 13px 15px;
   }
 
-  .dc-export > .page:nth-of-type(2) .functional-context p,
-  .dc-export > .page:nth-of-type(4) .functional-context p,
-  .dc-export > .page:nth-of-type(5) .functional-context p,
-  .dc-export > .page:nth-of-type(6) .functional-context p,
-  .dc-export > .page:nth-of-type(7) .functional-context p {
+  .dc-export > .page.dc-detail-page .functional-context p {
     font-size: 12.5px;
     line-height: 1.5;
   }
 
-  .dc-export > .page:nth-of-type(2) .experience li,
-  .dc-export > .page:nth-of-type(4) .experience li,
-  .dc-export > .page:nth-of-type(5) .experience li,
-  .dc-export > .page:nth-of-type(6) .experience li,
-  .dc-export > .page:nth-of-type(7) .experience li {
+  .dc-export > .page.dc-detail-page .experience li {
     margin-bottom: 7px;
     font-size: 12.5px;
     line-height: 1.42;
   }
 
-  .dc-export > .page:nth-of-type(2) .experience-body p,
-  .dc-export > .page:nth-of-type(4) .experience-body p,
-  .dc-export > .page:nth-of-type(5) .experience-body p,
-  .dc-export > .page:nth-of-type(6) .experience-body p,
-  .dc-export > .page:nth-of-type(7) .experience-body p {
+  .dc-export > .page.dc-detail-page .experience-body p {
     font-size: 12px;
     line-height: 1.45;
   }
@@ -1277,5 +1258,15 @@ h4 {
   .dc-export .stack-line {
     margin-top: 13px;
     padding-top: 12px;
+  }
+}
+
+@media print {
+  .dc-export > .page.dc-dense-page .experience {
+    line-height: 1.4;
+  }
+
+  .dc-export > .page.dc-dense-page .experience li {
+    margin-bottom: 4px;
   }
 }
